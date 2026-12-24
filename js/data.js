@@ -2,6 +2,23 @@
 // Muốn thêm từ: chép một dòng và sửa lại. Mỗi từ tiếng Anh chỉ xuất hiện một lần.
 (function (root) {
   const RAW = {
+    "🧑‍🔧 Nghề nghiệp": `
+teacher|/ˈtiːtʃər/|giáo viên|My teacher is very patient.|Giáo viên của tôi rất kiên nhẫn.
+doctor|/ˈdɑːktər/|bác sĩ|The doctor works at a big hospital.|Bác sĩ làm việc ở một bệnh viện lớn.
+nurse|/nɜːrs/|y tá|The nurse checked my temperature.|Y tá đã đo nhiệt độ cho tôi.
+engineer|/ˌendʒɪˈnɪr/|kỹ sư|He is an engineer at a car company.|Anh ấy là kỹ sư ở một công ty ô tô.
+accountant|/əˈkaʊntənt/|kế toán|Our accountant pays the bills.|Kế toán của chúng tôi thanh toán các hóa đơn.
+lawyer|/ˈlɔɪər/|luật sư|You should talk to a lawyer.|Bạn nên nói chuyện với luật sư.
+police officer|/pəˈliːs ˌɔːfɪsər/|cảnh sát|The police officer helped the old man.|Cảnh sát đã giúp ông cụ.
+firefighter|/ˈfaɪərfaɪtər/|lính cứu hỏa|Firefighters have a dangerous job.|Lính cứu hỏa có công việc nguy hiểm.
+farmer|/ˈfɑːrmər/|nông dân|The farmer grows rice.|Người nông dân trồng lúa.
+driver|/ˈdraɪvər/|tài xế|The bus driver is very careful.|Tài xế xe buýt rất cẩn thận.
+chef|/ʃef/|đầu bếp|The chef makes great noodles.|Đầu bếp nấu mì rất ngon.
+waiter|/ˈweɪtər/|bồi bàn|The waiter brought us some water.|Bồi bàn mang nước cho chúng tôi.
+hairdresser|/ˈherdresər/|thợ làm tóc|My hairdresser is always busy.|Thợ làm tóc của tôi luôn bận rộn.
+electrician|/ɪˌlekˈtrɪʃn/|thợ điện|We need an electrician to fix the lights.|Chúng tôi cần thợ điện sửa đèn.
+salesperson|/ˈseɪlzpɜːrsn/|nhân viên bán hàng|The salesperson showed me a new phone.|Nhân viên bán hàng cho tôi xem một chiếc điện thoại mới.
+programmer|/ˈproʊɡræmər/|lập trình viên|She works from home as a programmer.|Cô ấy là lập trình viên làm việc tại nhà.`,
     "👋 Giao tiếp": `
 introduce|/ˌɪntrəˈduːs/|giới thiệu|Let me introduce my friend.|Để tôi giới thiệu bạn tôi.
 nickname|/ˈnɪkneɪm/|biệt danh|Her nickname is Bee.|Biệt danh của cô ấy là Bee.
